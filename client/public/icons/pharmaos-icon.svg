@@ -1,0 +1,19 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <path d="M256 118c-28 0-51 23-51 51v36h-36c-28 0-51 23-51 51s23 51 51 51h36v36c0 28 23 51 51 51s51-23 51-51v-36h36c28 0 51-23 51-51s-23-51-51-51h-36v-36c0-28-23-51-51-51Z" fill="white"/>
+  <path d="M256 145c13 0 24 11 24 24v63h63c13 0 24 11 24 24s-11 24-24 24h-63v63c0 13-11 24-24 24s-24-11-24-24v-63h-63c-13 0-24-11-24-24s11-24 24-24h63v-63c0-13 11-24 24-24Z" fill="url(#pill)"/>
+  <circle cx="362" cy="150" r="29" fill="#BAE6FD" fill-opacity=".86"/>
+  <circle cx="149" cy="362" r="24" fill="#A7F3D0" fill-opacity=".88"/>
+  <defs>
+    <linearGradient id="bg" x1="74" x2="443" y1="54" y2="451" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10B981"/>
+      <stop offset=".52" stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="145" x2="367" y1="145" y2="367" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DCFCE7"/>
+      <stop offset=".5" stop-color="#99F6E4"/>
+      <stop offset="1" stop-color="#BFDBFE"/>
+    </linearGradient>
+  </defs>
+</svg>
